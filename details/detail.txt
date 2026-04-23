@@ -1,0 +1,18 @@
+Future-based Designing :
+=> Aavi design je scalable + reusable + clean hoy
+=> Aagal jaine project moto thay to pan easy manage thai
+
+
+Atomic Design :
+=> Atomic Design ek method che UI ne small thi big parts ma divide karvani. (buttn multipe jagya jai ne use kari saki)
+
+Component :
+=> Component etle UI no small reusable part.
+=> “Web page ne nana-nana parts ma divide kariye → ene Component kevay”
+
+future => componets
+
+Combination :
+=> 2 ke vadhare vastu ne sathe use karvi
+=> Mix kari ne ek sathe kaam karvu
+

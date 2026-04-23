@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* crollbar remove mate */
+#rigth::-webkit-scrollbar{
+  display: none;
+
+}
